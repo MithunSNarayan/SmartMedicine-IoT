@@ -1,0 +1,21 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Eclipse IDE files
+.settings/
+.classpath
+.project
+.factorypath
+
+# Packaged files & logs
+*.war
+*.jar
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
